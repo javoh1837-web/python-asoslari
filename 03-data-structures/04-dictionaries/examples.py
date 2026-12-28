@@ -68,3 +68,90 @@
 # print(telefon)
 # telefon = telefonlar.get("hasan")
 # print(telefon)
+
+
+# -------------------------------------------------------
+
+# # .items()
+# talaba_0 = {
+#     "ism": "Alijon",
+#     "familiya": "Shamshiyev",
+#     "yosh": 22,
+#     "fakultet": "Informatika",
+#     "kurs": 4,
+# }
+# print(talaba_0.items())
+
+# for kalit, qiymat in talaba_0.items():
+#     print(f"Kalit: {kalit}")
+#     print(f"Qiymat: {qiymat}\n")
+
+telefonlar = {
+    "ali": "iphone x",
+    "vali": "galaxy s9",
+    "olim": "mi 10 pro",
+    "orif": "nokia 3310",
+    "anvar": "pixel 3xl",
+}
+
+# for k, q in telefonlar.items():
+#     print(f"{k.title()}ning telefoni {q}")
+
+mahsulotlar = {
+    "olma": 10_000,
+    "anor": 20_000,
+    "uzum": 40_000,
+    "anjir": 25_000,
+    "shaftoli": 30_000,
+}
+# print(mahsulotlar.keys())
+
+# print("Do'kondagi mahsulotlar:")
+# for mahsulot in mahsulotlar.keys():
+#     print(f"-> {mahsulot.title()}")
+
+# print("Do'kondagi mahsulotlar:")
+# for mahsulot in mahsulotlar:
+#     print(f"-> {mahsulot.title()}")
+
+# bozorlik = ["anor", "uzum", "non", "baliq"]
+
+# for mahsulot in mahsulotlar:
+#     if mahsulot in bozorlik:
+#         print(f"{mahsulot.title()} {mahsulotlar[mahsulot]} so'm.")
+
+# for buyum in bozorlik:
+#     if buyum not in mahsulotlar:
+#         print(f"Iltimos, do'koningizga {buyum} ham olib keling!")
+
+# print("Do'konimizdagi mahsulotlar:")
+# for mahsulot in sorted(mahsulotlar):
+#     print(f"{mahsulot.title()}")
+
+# # .values()
+# jami_qiymat = sum(mahsulotlar.values())
+# print(f"Do'kondagi barcha mahsulotlar qiymati {jami_qiymat} so'm.")
+
+# print(telefonlar.values())
+
+# print("Foydalanuvchilar quyidagi telefonlarni ishlatishadi:")
+# for tel in telefonlar.values():
+#     print(tel)
+
+# set
+telefonlar["hamida"] = "galaxy s9"
+telefonlar["maryam"] = "huawei p30"
+telefonlar["tohir"] = "iphone x"
+telefonlar["umar"] = "iphone x"
+
+# print("Foydalanuvchilar quyidagi telefonlarni ishlatishadi:")
+# for tel in telefonlar.values():
+#     print(tel)
+
+# print("Foydalanuvchilar quyidagi telefonlarni ishlatishadi:")
+# for tel in set(telefonlar.values()):
+#     print(tel)
+
+toys = {"ball", "car", "lamb", "car", "bear", "car"}
+print(type(toys))
+print(toys)
