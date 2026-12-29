@@ -83,3 +83,161 @@ telefonlar["umar"] = "iphone x"
 # # Telefon modellarini alifbo tartibida chiqarish
 # for telefon in sorted(set(telefonlar.values())):
 #     print(telefon)
+
+# ------------------------------------------------------------------------------
+
+agents = [
+    {
+        "name": "Hoshimi Miyabi",
+        "rank": "S",
+        "faction": "Section 6",
+        "role": "Anomaly",
+        "attribute": "Frost",
+        "weapon": "Katana",
+        "species": "Fox Thiren",
+        "skills": ["Basic Attack", "Frostfall", "Shimotsuki"],
+        "abilities": ["High damage", "Frost application", "Critical damage"],
+        "personality": ["Serious", "Disciplined", "Determined"],
+        "hobbies": ["Sword training", "Reading"],
+        "is_playable": True,
+        "is_human": False,
+        "is_favorite": True,
+        "level": 60,
+        "age": 18,
+        "hp": 8500,
+        "attack": 920,
+        "defense": 600,
+        "crit_rate": 0.75,
+        "crit_damage": 1.50,
+        "win_rate": 0.92,
+    },
+    {
+        "name": "Ellen Joe",
+        "rank": "S",
+        "faction": "Victoria Housekeeping",
+        "role": "Attack",
+        "attribute": "Ice",
+        "weapon": "Scissors",
+        "species": "Shark Thiren",
+        "skills": ["Basic Attack", "Dash Attack", "Sharknami"],
+        "abilities": ["Ice damage", "Fast attacks", "Critical damage"],
+        "personality": ["Lazy", "Calm", "Sarcastic"],
+        "hobbies": ["Sleeping", "Listening to music"],
+        "is_playable": True,
+        "is_human": False,
+        "is_favorite": False,
+        "level": 60,
+        "age": 17,
+        "hp": 8200,
+        "attack": 950,
+        "defense": 580,
+        "crit_rate": 0.68,
+        "crit_damage": 1.60,
+        "win_rate": 0.89,
+    },
+    {
+        "name": "Jane Doe",
+        "rank": "S",
+        "faction": "Criminal Investigation",
+        "role": "Anomaly",
+        "attribute": "Physical",
+        "weapon": "Knives",
+        "species": "Rat Thiren",
+        "skills": ["Basic Attack", "Salchow Jump", "Passion Stream"],
+        "abilities": ["Physical damage", "Anomaly buildup", "Evasion"],
+        "personality": ["Clever", "Playful", "Manipulative"],
+        "hobbies": ["Investigation", "Dancing"],
+        "is_playable": True,
+        "is_human": False,
+        "is_favorite": True,
+        "level": 60,
+        "age": 20,
+        "hp": 7900,
+        "attack": 980,
+        "defense": 550,
+        "crit_rate": 0.65,
+        "crit_damage": 1.45,
+        "win_rate": 0.91,
+    },
+    {
+        "name": "Burnice White",
+        "rank": "S",
+        "faction": "Sons of Calydon",
+        "role": "Anomaly",
+        "attribute": "Fire",
+        "weapon": "Flamethrowers",
+        "species": "Human",
+        "skills": ["Basic Attack", "Fuel-Fed Flame", "Heatwave"],
+        "abilities": ["Fire damage", "Burn application", "Off-field damage"],
+        "personality": ["Energetic", "Cheerful", "Outgoing"],
+        "hobbies": ["Mixing drinks", "Partying"],
+        "is_playable": True,
+        "is_human": True,
+        "is_favorite": False,
+        "level": 60,
+        "age": 20,
+        "hp": 8100,
+        "attack": 900,
+        "defense": 570,
+        "crit_rate": 0.62,
+        "crit_damage": 1.55,
+        "win_rate": 0.87,
+    },
+    {
+        "name": "Zhu Yuan",
+        "rank": "S",
+        "faction": "Criminal Investigation",
+        "role": "Attack",
+        "attribute": "Ether",
+        "weapon": "Firearms",
+        "species": "Thiren",
+        "skills": ["Basic Attack", "Ether Buckshot", "Full Barrage"],
+        "abilities": ["Ether damage", "Ranged attacks", "Burst damage"],
+        "personality": ["Responsible", "Serious", "Hardworking"],
+        "hobbies": ["Training", "Reading"],
+        "is_playable": True,
+        "is_human": False,
+        "is_favorite": False,
+        "level": 60,
+        "age": 24,
+        "hp": 8300,
+        "attack": 940,
+        "defense": 590,
+        "crit_rate": 0.70,
+        "crit_damage": 1.50,
+        "win_rate": 0.90,
+    },
+]
+
+# for agent in agents:
+#     name = agent.get("name")
+#     rank = agent.get("rank")
+#     role = agent.get("role")
+#     skills = agent.get("skills")
+#     print(f"Name: {name}\nRank: {rank}\nRole: {role}")
+#     print(f"Skills ({len(skills)}):")
+#     for skill in skills:
+#         print(f"- {skill}")
+
+s_rank_agents = []
+ar = []  # attack rate
+for agent in agents:
+    rank = agent.get("rank")
+    if rank.lower() == "s":
+        s_rank_agents.append(agent)
+        ar.append(agent.get("attack"))
+        name = agent.get("name")
+        role = agent.get("role")
+        age = agent.get("age")
+        hp = agent.get("hp")
+        level = agent.get("level")
+        print(f"Name: {name}\nRole: {role}\nAge: {age}\nHP: {hp}\nLevel: {level}\n")
+
+aar = sum(ar) / len(s_rank_agents)
+print(f"Average attack rate: {aar}")
+
+# for agent in agents:
+#     rank = agent.get("rank")
+#     if rank.lower() == "s":
+#         for key, val in agent.items():
+#             print(f"{key.upper()}: {val}")
